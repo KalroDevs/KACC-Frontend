@@ -1,0 +1,276 @@
+/* Auth Container Styles - Only for login/register pages */
+.authContainer {
+    width: 100%;
+    max-width: 520px;
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 2rem;
+    box-shadow: 0 30px 50px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 10;
+}
+
+.brandHeader {
+    background: linear-gradient(135deg, #0f3b12, #1b5e20);
+    padding: 1.3rem 1.8rem;
+    text-align: center;
+    color: white;
+}
+
+.logoIcon {
+    font-size: 2.4rem;
+    background: #ffffff20;
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    border-radius: 50%;
+    margin: 0 auto 0.6rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brandHeader h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+}
+
+.brandHeader p {
+    font-size: 0.8rem;
+    opacity: 0.9;
+}
+
+.langRow {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0.8rem 1.8rem 0rem 1.8rem;
+    background: #ffffff;
+    border-bottom: 1px solid #eef2e8;
+}
+
+.langSelector {
+    background: #f0f7ed;
+    border: 1px solid #cfe3ca;
+    border-radius: 2rem;
+    padding: 0.45rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #1c441e;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+}
+
+.tabBar {
+    display: flex;
+    background: #fefef9;
+    border-bottom: 1px solid #e0ecd9;
+    padding: 0 1rem;
+}
+
+.tabBtn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 1rem 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #4b6b42;
+    cursor: pointer;
+    transition: 0.2s;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-bottom: 3px solid transparent;
+}
+
+.tabBtn.active {
+    color: #1b5e20;
+    border-bottom: 3px solid #2e7d32;
+    background: #ffffff;
+}
+
+.formsContainer {
+    padding: 1.8rem 2rem 2rem 2rem;
+    background: #ffffff;
+}
+
+.authForm {
+    display: none;
+    animation: fade 0.25s ease;
+}
+
+.authForm.activeForm {
+    display: block;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(5px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+.inputGroup {
+    margin-bottom: 1.3rem;
+    position: relative;
+}
+
+.inputGroup i {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #7c8f74;
+    font-size: 1rem;
+    z-index: 1;
+}
+
+.inputGroup input, 
+.inputGroup select {
+    width: 100%;
+    padding: 0.85rem 1rem 0.85rem 2.7rem;
+    font-size: 0.9rem;
+    border: 1.5px solid #e2ecd9;
+    border-radius: 1.2rem;
+    background: #ffffff;
+    font-family: 'Inter', sans-serif;
+    transition: 0.2s;
+}
+
+.inputGroup input:focus, 
+.inputGroup select:focus {
+    outline: none;
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 3px rgba(46,125,50,0.15);
+}
+
+.row2col {
+    display: flex;
+    gap: 1rem;
+}
+
+.row2col .inputGroup {
+    flex: 1;
+}
+
+.roleButtons {
+    margin: 1rem 0 1rem 0;
+}
+
+.roleLabelSm {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #2a4b24;
+    margin-bottom: 0.4rem;
+    display: block;
+}
+
+.roleFlex {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.rolePill {
+    background: #f4faf2;
+    border: 1.5px solid #d3e6cd;
+    border-radius: 3rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.rolePill.activePill {
+    background: #e0f2df;
+    border-color: #2e7d32;
+    color: #1b5e20;
+}
+
+.submitBtn {
+    width: 100%;
+    background: #1b5e20;
+    border: none;
+    padding: 0.9rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: white;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 0.5rem;
+}
+
+.submitBtn:hover {
+    background: #0f4a13;
+    transform: scale(0.98);
+}
+
+.infoNote {
+    background: #fef6e0;
+    font-size: 0.7rem;
+    padding: 0.7rem;
+    border-radius: 1rem;
+    margin-top: 1.2rem;
+    text-align: center;
+    color: #7a6a3a;
+}
+
+.footer {
+    background: #f9fcf7;
+    padding: 0.8rem;
+    text-align: center;
+    font-size: 0.7rem;
+    border-top: 1px solid #e0ecd9;
+    color: #5a7c52;
+}
+
+.toastMsg {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e3a1ee6;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 40px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    z-index: 999;
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none;
+    backdrop-filter: blur(8px);
+}
+
+.badge {
+    display: inline-block;
+    background: #ffb74d;
+    color: #2e3b1f;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.2rem 0.8rem;
+    border-radius: 40px;
+    margin-top: 0.6rem;
+}
+
+@media (max-width: 520px) {
+    .formsContainer {
+        padding: 1.5rem;
+    }
+    .row2col {
+        flex-direction: column;
+        gap: 0;
+    }
+}
